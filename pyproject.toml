@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "heimdall-soc-triage"
+version = "1.0.0"
+description = "H.E.I.M.D.A.L.L. - Autonomous SOC Alert Triage, MITRE ATT&CK Threat Hunter & IR Playbook Engine (+ MCP Server)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Girish Ramesh Kukreja (GK)" }]
+
+[project.scripts]
+heimdall = "heimdall.cli:main"
