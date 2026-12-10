@@ -2,6 +2,9 @@
 
 **Hostile Event Investigation, MITRE Detection & Automated Log Triage**
 
+[![Glama MCP Directory](https://img.shields.io/badge/Glama-MCP%20Directory-00b894.svg)](https://glama.ai/mcp/servers/kukrejaagirish/heimdall-soc-triage)
+Listed on Glama MCP Directory: [H.E.I.M.D.A.L.L. SOC Triage MCP Server](https://glama.ai/mcp/servers/kukrejaagirish/heimdall-soc-triage)
+
 H.E.I.M.D.A.L.L. is a zero-dependency Python SOC Alert Triage Engine, MITRE ATT&CK Threat Hunter, NIST 800-61 Incident Response Playbook Generator, and JSON-RPC 2.0 Model Context Protocol (MCP) Server.
 
 It ingests JSONL security telemetry (SIEM, EDR, IAM, and network proxy logs), correlates multi-stage attacker activity into scored incidents by entity, maps detections to MITRE ATT&CK tactics and techniques, and generates actionable containment and eradication playbooks.
